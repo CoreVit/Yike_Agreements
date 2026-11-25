@@ -17,6 +17,10 @@
 - `safebridge/privacy-policy/index.html`：守望鸿龄隐私政策，2026-10-07 首次发布版本
 - 守望鸿龄用户协议：https://corevit.github.io/Yike_Agreements/safebridge/user-agreement/
 - 守望鸿龄隐私政策：https://corevit.github.io/Yike_Agreements/safebridge/privacy-policy/
+- `choice/user-agreement/index.html`：一刻选择用户服务协议，2026-11-25 首次发布版本
+- `choice/privacy-policy/index.html`：一刻选择隐私政策，2026-11-25 首次发布版本
+- 一刻选择用户服务协议：https://corevit.github.io/Yike_Agreements/choice/user-agreement/
+- 一刻选择隐私政策：https://corevit.github.io/Yike_Agreements/choice/privacy-policy/
 
 ## 维护约定
 
