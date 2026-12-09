@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>一刻休闲 隐私政策</title>
+<style>
+  :root {
+    --bg: #0f0f1a;
+    --card: #1a1a2e;
+    --text: rgba(255,255,255,0.9);
+    --secondary: rgba(255,255,255,0.5);
+    --accent: #7c6cff;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "HarmonyOS Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    padding: 24px 16px 48px;
+  }
+  .container { max-width: 720px; margin: 0 auto; }
+  .header {
+    text-align: center;
+    padding: 32px 0 24px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    margin-bottom: 24px;
+  }
+  .header h1 { font-size: 22px; font-weight: 600; margin-bottom: 8px; }
+  .header .date { color: var(--secondary); font-size: 13px; }
+  h5 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 24px 0 12px;
+    color: var(--accent);
+  }
+  p { margin-bottom: 12px; font-size: 14px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { margin: 0 0 12px 20px; font-size: 14px; }
+  li { margin-bottom: 6px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 13px;
+  }
+  th, td {
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 8px 12px;
+    text-align: left;
+  }
+  th { background: rgba(124,108,255,0.15); font-weight: 600; }
+  b { color: rgba(255,255,255,0.95); }
+  @media (max-width: 480px) {
+    body { padding: 16px 12px 32px; }
+    .header h1 { font-size: 18px; }
+    h5 { font-size: 15px; }
+    p { font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>一刻休闲 隐私政策</h1>
+    <p class="date">更新日期：2026年12月8日</p>
+  </div>
+
+  <h5>1. 引言</h5>
+  <p>一刻休闲（以下简称"我们"）是一款基于 HarmonyOS 智能手表的本地放松与解压应用，提供沙粒、水滴、涂鸦、呼吸、光影、节奏等多种感官放松体验。</p>
+  <p><b>我们非常重视您的隐私。</b>本隐私政策旨在向您说明我们如何收集、使用、存储和保护您的信息。</p>
+
+  <h5>2. 信息收集与使用</h5>
+  <p>一刻休闲是一款<b>纯本地应用</b>，我们不会收集、上传或分享任何个人信息。具体来说：</p>
+  <table>
+    <tr><th>功能</th><th>是否收集数据</th><th>用途说明</th></tr>
+    <tr><td>沙粒/水滴/涂鸦等互动游戏</td><td>否</td><td>所有交互数据仅在设备本地内存中处理</td></tr>
+    <tr><td>收藏与计数</td><td>否</td><td>使用 HarmonyOS Preferences 存储在设备本地</td></tr>
+    <tr><td>呼吸引导</td><td>否</td><td>基于本地定时器，无网络请求</td></tr>
+    <tr><td>触觉反馈</td><td>否</td><td>调用系统振动能力，不记录振动数据</td></tr>
+    <tr><td>加速度计</td><td>否</td><td>仅实时读取用于体感互动，不存储不传输</td></tr>
+  </table>
+
+  <h5>3. 权限说明</h5>
+  <p>一刻休闲在手表上仅申请以下系统权限：</p>
+  <ul>
+    <li><b>振动（ohos.permission.VIBRATE）</b>：用于游戏中的触觉反馈，增强沉浸感</li>
+    <li><b>加速度计（ohos.permission.ACCELEROMETER）</b>：用于体感互动游戏（如摇动手腕）</li>
+  </ul>
+  <p>这些权限均为系统常规权限，不会上传任何数据。</p>
+
+  <h5>4. 数据存储</h5>
+  <p>您的收藏记录、计数设置等偏好数据均通过 HarmonyOS Preferences 加密存储在设备本地。卸载应用时这些数据将被永久删除。</p>
+
+  <h5>5. 第三方服务</h5>
+  <p>一刻休闲<b>不集成任何第三方 SDK、广告平台或分析工具</b>，不向任何第三方共享您的信息。</p>
+
+  <h5>6. 儿童隐私</h5>
+  <p>一刻休闲不面向未满 14 周岁的儿童提供服务。如您是儿童监护人，请监督儿童使用本应用。</p>
+
+  <h5>7. 隐私政策更新</h5>
+  <p>我们可能会不时更新本隐私政策。更新后将在应用内提示您重新确认。重大变更将以显著方式通知。</p>
+
+  <h5>8. 联系我们</h5>
+  <p>如您对本隐私政策有任何疑问，可通过应用内反馈与我们联系。</p>
+
+  <p style="margin-top:32px;color:var(--secondary);font-size:12px;text-align:center;">
+    一刻休闲 · 本地优先 · 隐私无忧
+  </p>
+</div>
+</body>
+</html>
